@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 490" width="900" height="490" role="img" aria-label="Naimul Islam Omit, Full Stack Developer at Rise Together">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ee2e8"/><stop offset=".5" stop-color="#5c74ff"/><stop offset="1" stop-color="#ff68c8"/></linearGradient>
+    <radialGradient id="t"><stop offset="0" stop-color="#20b2a6" stop-opacity=".34"/><stop offset="1" stop-color="#20b2a6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="v"><stop offset="0" stop-color="#966ef0" stop-opacity=".28"/><stop offset="1" stop-color="#966ef0" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect x="2" y="2" width="896" height="486" rx="18"/></clipPath>
+  </defs>
+  <style>
+    text{font:500 18px ui-monospace,SFMono-Regular,"Cascadia Code",Menlo,Consolas,monospace;white-space:pre}
+    .a,.b{animation:i .45s ease-out both}
+    .b{animation-name:s}
+    @keyframes i{from{opacity:0}}
+    @keyframes s{from{opacity:0;transform:translateX(-16px)}}
+    .k{animation:k 1s steps(1) infinite}@keyframes k{50%{opacity:0}}
+    .p{animation:p 1.8s ease-in-out infinite}@keyframes p{50%{opacity:.35}}
+    .m{animation:m 9s ease-in-out infinite alternate}@keyframes m{to{transform:translate(-90px,50px)}}
+    .a0{animation-delay:.3s}.b0{animation-delay:.65s}.a1{animation-delay:1s}.b1{animation-delay:1.35s}.a2{animation-delay:1.7s}.b2{animation-delay:2.05s}.a3{animation-delay:2.4s}.b3{animation-delay:2.75s}.a4{animation-delay:3.1s}.b4{animation-delay:3.45s}.a5{animation-delay:3.8s}.b5{animation-delay:4.15s}.e{animation-delay:4.5s}
+    @media (prefers-reduced-motion:reduce){.a,.b,.k,.p,.m{animation:none}}
+  </style>
+  <rect x="2" y="2" width="896" height="486" rx="18" fill="#0f1418"/>
+  <g clip-path="url(#c)">
+    <circle class="m" cx="800" cy="90" r="300" fill="url(#t)"/><circle cx="640" cy="490" r="260" fill="url(#v)"/>
+    <rect x="2" y="2" width="896" height="46" fill="#1a2329" opacity=".85"/>
+  </g>
+  <circle cx="34" cy="25" r="6.5" fill="#ff5f57"/><circle cx="56" cy="25" r="6.5" fill="#febc2e"/><circle cx="78" cy="25" r="6.5" fill="#28c840"/>
+  <text x="450" y="31" text-anchor="middle" style="font-size:14px" fill="#8b96a3">naimul-islam.vercel.app</text>
+  <g transform="translate(600 199)" opacity=".16"><text style="font-size:150px;font-weight:700" fill="#5ee2e8">&lt;/&gt;</text></g>
+  <g class="a a0"><text x="36" y="96"><tspan fill="#20b2a6" font-weight="700">omit@dhaka</tspan><tspan fill="#8b96a3">:~$ </tspan><tspan fill="#f0f2f5">whoami</tspan></text></g>
+  <g class="b b0"><text x="60" y="125" fill="#f0f2f5">Naimul Islam Omit</text></g>
+  <g class="a a1"><text x="36" y="158"><tspan fill="#20b2a6" font-weight="700">omit@dhaka</tspan><tspan fill="#8b96a3">:~$ </tspan><tspan fill="#f0f2f5">role</tspan></text></g>
+  <g class="b b1"><text x="60" y="187"><tspan fill="#5ee2e8" font-weight="600">Full Stack Developer</tspan><tspan fill="#8b96a3"> at </tspan><tspan fill="#ffb454" font-weight="600">Rise Together</tspan></text></g>
+  <g class="a a2"><text x="36" y="220"><tspan fill="#20b2a6" font-weight="700">omit@dhaka</tspan><tspan fill="#8b96a3">:~$ </tspan><tspan fill="#f0f2f5">stack</tspan></text></g>
+  <g class="b b2"><text x="60" y="249"><tspan fill="#61dafb">React</tspan><tspan fill="#8b96a3">, </tspan><tspan fill="#f0f2f5">Next.js</tspan><tspan fill="#8b96a3">, </tspan><tspan fill="#6ea8ff">TypeScript</tspan><tspan fill="#8b96a3">, </tspan><tspan fill="#7ddc7a">Node.js</tspan></text></g>
+  <g class="a a3"><text x="36" y="282"><tspan fill="#20b2a6" font-weight="700">omit@dhaka</tspan><tspan fill="#8b96a3">:~$ </tspan><tspan fill="#f0f2f5">education</tspan></text></g>
+  <g class="b b3"><text x="60" y="311" fill="#d7b8ff">BSc in CSE, Sonargaon University</text></g>
+  <g class="a a4"><text x="36" y="344"><tspan fill="#20b2a6" font-weight="700">omit@dhaka</tspan><tspan fill="#8b96a3">:~$ </tspan><tspan fill="#f0f2f5">location</tspan></text></g>
+  <g class="b b4"><text x="60" y="373" fill="#f0f2f5">Dhaka, Bangladesh</text></g>
+  <g class="a a5"><text x="36" y="406"><tspan fill="#20b2a6" font-weight="700">omit@dhaka</tspan><tspan fill="#8b96a3">:~$ </tspan><tspan fill="#f0f2f5">status</tspan></text></g>
+  <g class="b b5"><circle class="p" cx="65" cy="429" r="5" fill="#4ade80"/><text x="80" y="435" fill="#4ade80">available for remote work</text></g>
+  <g class="a e"><text x="36" y="468"><tspan fill="#20b2a6" font-weight="700">omit@dhaka</tspan><tspan fill="#8b96a3">:~$ </tspan></text><rect class="k" x="196" y="453" width="10" height="19" fill="#5ee2e8"/></g>
+  <rect x="2" y="2" width="896" height="486" rx="18" fill="none" stroke="url(#b)" stroke-width="2"/>
+</svg>
