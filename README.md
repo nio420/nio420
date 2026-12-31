@@ -51,21 +51,12 @@ Building clean, responsive & user-friendly web applications
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://naimul-islam.vercel.app/"><img src="https://naimul-islam.vercel.app/opengraph-image.jpg" width="100%" alt="Portfolio website of Naimul Islam Omit" /></a>
-      <h3 align="center">🌐 Portfolio Website</h3>
-      <p align="center">Hand-made animations, dark and light mode</p>
-      <p align="center"><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
-      <p align="center"><a href="https://naimul-islam.vercel.app/"><b>Live</b></a> &nbsp;•&nbsp; <a href="https://github.com/nio420/personal-portfolio"><b>Code</b></a></p>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://courierpro-logistics.vercel.app/"><img src="https://naimul-islam.vercel.app/project/Courier.JPG" width="100%" alt="Courier and Logistics Platform" /></a>
       <h3 align="center">🚚 Courier & Logistics Platform</h3>
       <p align="center">Parcel delivery and shipment tracking</p>
       <p align="center"><code>Next.js</code> <code>TypeScript</code> <code>TanStack Query</code></p>
       <p align="center"><a href="https://courierpro-logistics.vercel.app/"><b>Live</b></a> &nbsp;•&nbsp; <a href="https://github.com/nio420/Courier-Logistics-Platform-backend"><b>Code</b></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://rentnest-official.vercel.app/"><img src="https://naimul-islam.vercel.app/project/rentnest.JPG" width="100%" alt="RentNest rental platform" /></a>
       <h3 align="center">🏠 RentNest</h3>
@@ -73,12 +64,21 @@ Building clean, responsive & user-friendly web applications
       <p align="center"><code>Next.js</code> <code>Express.js</code> <code>PostgreSQL</code> <code>Prisma</code></p>
       <p align="center"><a href="https://rentnest-official.vercel.app/"><b>Live</b></a> &nbsp;•&nbsp; <a href="https://github.com/nio420/rentnest-frontend"><b>Code</b></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://mern-ecommerce-client1.vercel.app/"><img src="https://naimul-islam.vercel.app/project/mern-ecommerce.jpeg" width="100%" alt="MERN Stack E-Commerce" /></a>
       <h3 align="center">🛒 MERN Stack E-Commerce</h3>
       <p align="center">Online shop with sign-in and product management</p>
       <p align="center"><code>MongoDB</code> <code>Express.js</code> <code>React</code> <code>Node.js</code></p>
       <p align="center"><a href="https://mern-ecommerce-client1.vercel.app/"><b>Live</b></a> &nbsp;•&nbsp; <a href="https://github.com/nio420/mern-ecommerce"><b>Code</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://panto-furniture-house.netlify.app/"><img src="https://naimul-islam.vercel.app/project/furniture-house.jpeg" width="100%" alt="Furniture House online showroom" /></a>
+      <h3 align="center">🛋️ Furniture House</h3>
+      <p align="center">Minimalist online showroom for modern furniture</p>
+      <p align="center"><code>React</code> <code>Tailwind CSS</code> <code>Firebase</code></p>
+      <p align="center"><a href="https://panto-furniture-house.netlify.app/"><b>Live</b></a> &nbsp;•&nbsp; <a href="https://github.com/nio420/panto-furniture"><b>Code</b></a></p>
     </td>
   </tr>
 </table>
